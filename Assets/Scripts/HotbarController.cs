@@ -1,3 +1,4 @@
+//script for hotbar
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -6,12 +7,13 @@ public class HotbarController : MonoBehaviour
 {
     public GameObject hotbarPanel;
     public GameObject slotPrefab;
-    public int slotCount = 10; // 1 to 10 on keyboard
+    public int slotCount = 10; //1 to 10 on keyboard
 
     //private ItemDictionary itemDictionary;
 
     private Key[] hotbarKeys;
     
+    //hotbar keys
     private void Awake(){
         //itemDictionary = Object.FindAnyObjectByType<ItemDictionary>();
 
@@ -22,6 +24,7 @@ public class HotbarController : MonoBehaviour
         }
     }
 
+    //keys pressed
     void Update()
     {
         //checking if key is pressed
@@ -33,10 +36,16 @@ public class HotbarController : MonoBehaviour
         }
     }
 
+    //item used
+    //int index --> number associated to each slot
     void UseItemInSlot(int index){
+        //finding the slot
         Slot slot = hotbarPanel.transform.GetChild(index).GetComponent<Slot>();
+        //if slot has item so is not empty
         if(slot.currentItem != null){
+            //item in that specific slot
             Item item = slot.currentItem.GetComponent<Item>();
+            //uses it
             item.UseItem();
         }
     }

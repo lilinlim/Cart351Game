@@ -1,8 +1,10 @@
+//script for items
 using UnityEngine;
 using UnityEngine.UI;
 
 public class Item : MonoBehaviour
 {
+    //for item identification
     public int ID;
     public string Name;
 
@@ -16,8 +18,10 @@ public class Item : MonoBehaviour
     //picking up an item
     public virtual void PickUp(){
         Sprite itemIcon = GetComponent<Image>().sprite;
-        if(ItemPickupUIController.Instance != null){ //making sure you can pick it up
-            ItemPickupUIController.Instance.ShowItemPickup(Name, itemIcon); //displaying the notif
+        //making sure you can pick it up
+        if(ItemPickupUIController.Instance != null){ 
+            //displaying the pickup notif
+            ItemPickupUIController.Instance.ShowItemPickup(Name, itemIcon); 
         }
     }
 }

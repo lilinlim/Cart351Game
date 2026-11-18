@@ -1,0 +1,11 @@
+Resources:
+Needs:
+- Hunger:
+    https://youtu.be/34cxdprbpaU?si=nVratXp5lffHvrks
+    https://discussions.unity.com/t/constantly-decrease-a-value/20707/2 
+    https://discussions.unity.com/t/hunger-and-thirst-depletion/556978 
+> depletion over time
+> clamps stats
+> eventual restoration
+> FLOAT NOT INT.. int reduces the bar TOO QUICKLY
+

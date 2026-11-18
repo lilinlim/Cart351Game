@@ -1,3 +1,4 @@
+//script to save data
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -6,6 +7,7 @@ using UnityEngine;
 
 public class SaveData
 {
+    //player position
     public Vector3 playerPosition;
     //boundary name for map
     public string mapBoundary;

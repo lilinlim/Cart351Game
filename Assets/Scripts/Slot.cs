@@ -1,3 +1,4 @@
+//script for each slot in inventory
 using UnityEngine;
 
 public class Slot : MonoBehaviour

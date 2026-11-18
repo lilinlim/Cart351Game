@@ -1,0 +1,34 @@
+Notes for the NPCS:
+Core traits: (starting with three)
+- social (how likely they'll approach others)
+    low: shy
+    high: outgoing
+- passiveness (how likely they'll do something)
+    low: energetic, go getter
+    high: lazy
+- logical ?
+- curiosity ?
+
+Needs:
+- Energy
+- Hunger
+- Entertainment
+- something for social ?
+More time passes, more needs bars are lower, so after they have to be replenished
+
+Names to be decided later, just using template names for now
+
+- Mister A *dog
+    social: 8
+    passiveness: 3
+    x: 
+
+- Mister B *cat
+    social: 3
+    passiveness: 8
+    x: 
+
+- Mister C *fox
+    social: 6
+    passiveness: 4
+    x: 

@@ -1,3 +1,6 @@
+// script for saving
+//NOT USED. kept for archive purposes
+
 // using Unity.Cinemachine;
 // using System.IO;
 // using UnityEngine;

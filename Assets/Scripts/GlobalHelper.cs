@@ -1,3 +1,4 @@
+//script too keep ids for save system //UPDATE ditched
 using UnityEngine;
 
 public static class GlobalHelper //accessible by all of the scripts

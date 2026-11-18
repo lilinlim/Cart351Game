@@ -1,0 +1,15 @@
+Notes for reminders
+
+Scriptable Objects
+Non-Monobehaviour: Not connected to a game object
+Used as a Data Container Class: To be applied to different things
+--> personality traits, dialogue, etc..
+
+Can't be attached directly ot a GameObject.. so how?
+By making a Monobehaviour script that references the ScriptableObject and attaches it
+
+# Personality
+- Personality traits are scriptable objects
+- Make a controller to be able to attach personality traits
+
+# Needs

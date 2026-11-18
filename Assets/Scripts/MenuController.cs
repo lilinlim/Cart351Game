@@ -1,3 +1,4 @@
+//script for menu controller (opening)
 using UnityEngine.InputSystem;
 using UnityEngine;
 

@@ -1,3 +1,4 @@
+//script for interactivity
 public interface IInteractable //for both items and npcs
 {
     void Interact(); //allow interactions
