@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 3540129553679836321}
   - component: {fileID: -4590845557732028091}
   - component: {fileID: -9092732126012646707}
+  - component: {fileID: -5018181860379937972}
   m_Layer: 0
   m_Name: NPC
   m_TagString: Untagged
@@ -220,3 +221,17 @@ MonoBehaviour:
   energyRed: 10
   funRed: 10
   socialRed: 10
+--- !u!114 &-5018181860379937972
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1270340182737134531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de84d7103a5bcab4b89533b943bbe584, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCUtility
+  decisionInterval: 3
+  currentActivity: 0

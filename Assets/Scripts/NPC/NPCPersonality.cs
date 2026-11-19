@@ -19,5 +19,5 @@ public class NPCPersonality : ScriptableObject
     //range first
     [Range(0, 10)]
     //personality trait
-    public int agreeableness = 0; //to change
+    public int playfulness = 0; //changed agreeableness to playfulness.. to see if it works
 }

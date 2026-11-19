@@ -9,6 +9,6 @@ public class NPCController : MonoBehaviour {
 
         Debug.Log("Sociability:" + personality.sociability +
         "| Passiveness: " + personality.passiveness +
-        "| Agreeableness: " + personality.agreeableness);
+        "| Agreeableness: " + personality.playfulness);
     }
 }

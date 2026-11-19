@@ -13,3 +13,11 @@ By making a Monobehaviour script that references the ScriptableObject and attach
 - Make a controller to be able to attach personality traits
 
 # Needs
+- Ranged values --> IMPORTANT because change a lot
+- Must clamp values so they don't go over or under limits
+- Reduces over time (change to smaller value eventually)
+
+# Activity
+- Enum list of activities NPCs can pick
+
+# Utility
