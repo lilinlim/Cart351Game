@@ -54,9 +54,13 @@ public class NPCUtility : MonoBehaviour
         float socialUrgent = 100f - needs.social;
 
         //scoring needs take into consideration personality traits
+        //should it eat? direct hunger
         float eatImportance = hungerUrgent;
+        //should it sleep? need to recharge based on energy consummed + more likely if more passive
         float sleepImportance = energyUrgent + personality.passiveness * 0.3f;
+        //should it go "have fun"? need for fun based on how playful
         float funImportance = funUrgent * (personality.playfulness / 100f);
+        //should it socialize? need for socializing based on how social
         float socialImportance = socialUrgent * (personality.sociability / 100f);
 
         //wandering
