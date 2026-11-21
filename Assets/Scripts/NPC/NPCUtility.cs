@@ -14,6 +14,7 @@ public class NPCUtility : MonoBehaviour
     //variables referencing other scripts
     private NPCNeeds needs;
     private NPCController personalityController;
+    private NPCActivityDestination activityDestination;
 
     //timer for decisions
     private float timer;
@@ -23,6 +24,8 @@ public class NPCUtility : MonoBehaviour
         needs = GetComponent<NPCNeeds>();
 
         personalityController = GetComponent<NPCController>();
+
+        activityDestination = GetComponent<NPCActivityDestination>();
     }
 
     private void Start(){
@@ -95,6 +98,8 @@ public class NPCUtility : MonoBehaviour
         }
 
         //to verify it works
-        Debug.Log(gameObject.name + currentActivity + topImportance.ToString("F1"));
+        Debug.Log("NPC UTILITY" + gameObject.name + currentActivity + topImportance.ToString("F1"));
+
+        activityDestination.GoToDestination(currentActivity);
     }
 }

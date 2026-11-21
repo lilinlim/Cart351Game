@@ -68,13 +68,13 @@ public class NPCNeeds : MonoBehaviour
         ClampingNeeds();
     }
 
-private void OnGUI()
-{
-    if (GUI.Button(new Rect(10, 10, 150, 30), "Test Eat"))
-    {
-        Debug.Log("TEST eat");
-        RestoreHunger(25f);
-        Debug.Log("hunger: " + hunger);
-    }
-}
+// private void OnGUI()
+// {
+//     if (GUI.Button(new Rect(10, 10, 150, 30), "Test Eat"))
+//     {
+//         Debug.Log("TEST eat");
+//         RestoreHunger(25f);
+//         Debug.Log("hunger: " + hunger);
+//     }
+// }
 }
