@@ -12,6 +12,9 @@ By making a Monobehaviour script that references the ScriptableObject and attach
 - Personality traits are scriptable objects
 - Make a controller to be able to attach personality traits
 
+# Controller
+- Allows to see npc traits
+
 # Needs
 - Ranged values --> IMPORTANT because change a lot
 - Must clamp values so they don't go over or under limits
@@ -21,3 +24,14 @@ By making a Monobehaviour script that references the ScriptableObject and attach
 - Enum list of activities NPCs can pick
 
 # Utility
+- Calculates how urgent one need is
+- Then decides it's importance to send them to that area to replenish the needs
+
+# Wandering
+- Edited to add NPC areas
+
+# Activity Destination
+- Links each destination to an area
+
+# Activity controller
+- 

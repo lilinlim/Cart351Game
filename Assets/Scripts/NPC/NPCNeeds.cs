@@ -1,3 +1,4 @@
+//script for npc needs
 using UnityEngine;
 
 public class NPCNeeds : MonoBehaviour

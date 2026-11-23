@@ -2619,7 +2619,7 @@ Transform:
   m_GameObject: {fileID: 503296090}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.42, y: 2.28, z: 0}
+  m_LocalPosition: {x: -3.22, y: 0.95, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5537,9 +5537,17 @@ PrefabInstance:
       value: NPC
       objectReference: {fileID: 0}
     - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+      propertyPath: needs
+      value: 
+      objectReference: {fileID: 1127245604}
+    - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
       propertyPath: bedArea
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+      propertyPath: funArea
+      value: 
+      objectReference: {fileID: 299449749}
     - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
       propertyPath: foodArea
       value: 
@@ -5548,6 +5556,14 @@ PrefabInstance:
       propertyPath: wanderer
       value: 
       objectReference: {fileID: 2126065935}
+    - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+      propertyPath: sleepArea
+      value: 
+      objectReference: {fileID: 503296091}
+    - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+      propertyPath: socialArea
+      value: 
+      objectReference: {fileID: 1122008105}
     - target: {fileID: 4800679048479311440, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.30977
@@ -5593,6 +5609,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+--- !u!114 &1127245604 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: -9092732126012646707, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+  m_PrefabInstance: {fileID: 1127245603}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee4864b4e28789c4cb2efa8e26cb7143, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCNeeds
 --- !u!224 &1145737792 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 453566401713718110, guid: 5b652b1e7b420ac4da9a02dd60786f28, type: 3}

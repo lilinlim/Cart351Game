@@ -1,17 +1,50 @@
+//script for activity destinations and designated areas
 using UnityEngine;
+using System.Collections; //REMINDER don't forget to call
 
 public class NPCActivityDestination : MonoBehaviour
 {
     public NPCWanderer wanderer;
+    public NPCNeeds needs;
 
     //location where the activities are done = destination
-    //
     public Transform foodArea;
-    public Transform bedArea;
+    public Transform sleepArea;
     public Transform funArea;
     public Transform socialArea;
 
+    //about activities
+    //TODO create unique values for each activity
+    public float activityLength = 3f; //how long it is
+    public float restoration = 20f; //how much the need is restored
+
+
+    //what npc is currently doing
+    private NPCActivity currentActivity;
+    private bool isMoving;
+    private bool isDoing;
+
+    public bool isBusy { get; private set; }
+
+    //check to see if npc is at destination
+    private void Update(){
+        if(isMoving && wanderer.atDestination){
+            isMoving = false;
+            StartCoroutine(DoActivity());
+        }
+    }
+
+
     public void GoToDestination(NPCActivity activity){
+        if(isBusy)
+            return;
+
+        currentActivity = activity;
+
+        if(activity == NPCActivity.Walk){
+            wanderer.ResumeWandering();
+            return;
+        }
         //temporary variable to hold the destination
         Transform destination = null;
 
@@ -22,7 +55,7 @@ public class NPCActivityDestination : MonoBehaviour
                 break;
             
             case NPCActivity.Sleep:
-                destination = bedArea;
+                destination = sleepArea;
                 break;
 
             case NPCActivity.Entertain:
@@ -32,14 +65,54 @@ public class NPCActivityDestination : MonoBehaviour
             case NPCActivity.Socialize:
                 destination = socialArea;
                 break;
-
-            case NPCActivity.Walk:
-                wanderer.ResumeWandering();
-                return;
         }
 
-        Debug.Log("NPC ACTIVITY DESTINATION " + gameObject.name + activity);
+        isBusy = true;
+        isMoving = true;
+
+        Debug.Log("NPC ACTIVITY DESTINATION " + gameObject.name + activity + "MOVING");
 
         wanderer.MoveTo(destination.position);
     }
+
+    //linked to coroutines
+    private IEnumerator DoActivity(){
+        isDoing = true;
+
+        Debug.Log("NPC ACTIVITY DESTINATION" + gameObject.name + currentActivity + "DOING");
+
+        //pauses the coroutine
+        yield return new WaitForSeconds(activityLength);
+
+        //restoration to each need when activity is done
+        switch(currentActivity){
+            case NPCActivity.Eat:
+                needs.RestoreHunger(restoration);
+                break;
+
+            case NPCActivity.Sleep:
+                needs.RestoreEnergy(restoration);
+                break;
+
+            case NPCActivity.Entertain:
+                needs.RestoreFun(restoration);
+                break;
+
+            case NPCActivity.Socialize:
+                needs.RestoreSocial(restoration);
+                break;
+        }
+
+        Debug.Log("NPC ACTIVITY DESTINATION" + gameObject.name + currentActivity + "FINISHED");
+
+        isDoing = false;
+        isBusy = false;
+
+        wanderer.ResumeWandering();
+    }
+
+        
+
+        
+    
 }

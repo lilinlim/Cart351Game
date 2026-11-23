@@ -10,14 +10,19 @@ Core traits: (starting with three)
 - curiosity ?
 
 Needs:
-- Energy
-- Hunger
-- Entertainment
+- energy
+- hunger
+- entertainment --> Fun (shorter variable)
 - something for social ?
 More time passes, more needs bars are lower, so after they have to be replenished
 
-Names to be decided later, just using template names for now
+Areas:
+- food
+- sleep
+- fun related
+- socialization area
 
+Names to be decided later, just using template names for now
 - Mister A *dog
     social: 8
     passiveness: 3
@@ -32,3 +37,7 @@ Names to be decided later, just using template names for now
     social: 6
     passiveness: 4
     x: 
+
+Animals:
+dog, cat, fox, bear, wolf, snow leopard, panther, lion, tiger
+bunny, sheep

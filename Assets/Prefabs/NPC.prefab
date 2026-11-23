@@ -249,7 +249,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCActivityDestination
   wanderer: {fileID: 0}
+  needs: {fileID: 0}
   foodArea: {fileID: 0}
-  bedArea: {fileID: 0}
+  sleepArea: {fileID: 0}
   funArea: {fileID: 0}
   socialArea: {fileID: 0}
