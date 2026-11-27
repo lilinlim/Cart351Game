@@ -108,6 +108,7 @@ public class NPCActivityDestination : MonoBehaviour
         isDoing = false;
         isBusy = false;
 
+        //continue default activity = wandering
         wanderer.ResumeWandering();
     }
 

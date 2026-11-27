@@ -137,8 +137,32 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1270340182737134531, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+      propertyPath: needs
+      value: 
+      objectReference: {fileID: 1653178697}
+    - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+      propertyPath: funArea
+      value: 
+      objectReference: {fileID: 299449749}
+    - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+      propertyPath: foodArea
+      value: 
+      objectReference: {fileID: 2019579271}
+    - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+      propertyPath: wanderer
+      value: 
+      objectReference: {fileID: 1653178699}
+    - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+      propertyPath: sleepArea
+      value: 
+      objectReference: {fileID: 503296091}
+    - target: {fileID: 3677035644320973378, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+      propertyPath: socialArea
+      value: 
+      objectReference: {fileID: 1122008105}
     - target: {fileID: 4800679048479311440, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.22
@@ -330,6 +354,7 @@ GameObject:
   - component: {fileID: 46061730}
   - component: {fileID: 46061732}
   - component: {fileID: 46061731}
+  - component: {fileID: 46061733}
   m_Layer: 0
   m_Name: player
   m_TagString: Player
@@ -664,6 +689,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrary
   m_Library: []
   m_SpriteLibraryAsset: {fileID: 7108339969198208228, guid: e50668224d9fe894d99178a2fa8fb115, type: 3}
+--- !u!114 &46061733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 46061722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f9b8bdaf1ef22a4c9ccd7283d50a11f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
+  interactionClose: 2
 --- !u!1 &50466065
 GameObject:
   m_ObjectHideFlags: 0
@@ -5532,6 +5570,10 @@ PrefabInstance:
       propertyPath: personality
       value: 
       objectReference: {fileID: 11400000, guid: ca2da318c9247224e9816764863a2e4e, type: 2}
+    - target: {fileID: 1040771350584324127, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1270340182737134531, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
       propertyPath: m_Name
       value: NPC
@@ -7267,6 +7309,28 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5b652b1e7b420ac4da9a02dd60786f28, type: 3}
+--- !u!114 &1653178697 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: -9092732126012646707, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+  m_PrefabInstance: {fileID: 24532522}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee4864b4e28789c4cb2efa8e26cb7143, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCNeeds
+--- !u!114 &1653178699 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3540129553679836321, guid: c82d1fb8c31da9c4187359f86c3693ea, type: 3}
+  m_PrefabInstance: {fileID: 24532522}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f10b6504880da2342960cad4816cee8b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCWanderer
 --- !u!224 &1659450114 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 453566401713718110, guid: 5b652b1e7b420ac4da9a02dd60786f28, type: 3}
