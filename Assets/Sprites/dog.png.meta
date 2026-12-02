@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: c52835e431d02404bbe3f18e2cfe6e92
+guid: 5d56189d3eca4874886443903046be7c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6158701302202823355
-    second: Faceset 1_0
+      213: 1480917699468073914
+    second: dog_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 38
+  spritePixelsToUnits: 48
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -96,17 +96,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Faceset 1_0
+      name: dog_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 10
         y: 0
-        width: 38
-        height: 38
+        width: 37
+        height: 47
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 54d077cbbc5e78aa0800000000000000
-      internalID: -6158701302202823355
+      spriteID: abb126a2dc64d8410800000000000000
+      internalID: 1480917699468073914
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Faceset 1_0: -6158701302202823355
+      dog_0: 1480917699468073914
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

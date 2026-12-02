@@ -23,6 +23,9 @@ public class NPCVisuals : MonoBehaviour
 
         //text for activity
         GUI.Label(new Rect(screenPos.x - 60, screenPos.y - 30, 120, 25), npcName + " "+  activityText);
+
+        //reset important so they don't affect other gui
+        //GUI.color = Color.white;
         
     }
 

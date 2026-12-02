@@ -19,6 +19,7 @@ GameObject:
   - component: {fileID: 3677035644320973378}
   - component: {fileID: 1676103212979714400}
   - component: {fileID: 3602458047997931595}
+  - component: {fileID: -9091449375013427794}
   m_Layer: 0
   m_Name: NPC
   m_TagString: NPC
@@ -220,10 +221,10 @@ MonoBehaviour:
   energy: 100
   fun: 100
   social: 100
-  hungerRed: 10
-  energyRed: 10
-  funRed: 10
-  socialRed: 10
+  hungerRange: {x: 0.5, y: 10}
+  energyRange: {x: 0.5, y: 10}
+  funRange: {x: 0.5, y: 10}
+  socialRange: {x: 0.5, y: 10}
 --- !u!114 &-5018181860379937972
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -284,4 +285,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9693253057c2efd4d9d2727a90ea25dd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
-  dialogue: {fileID: 0}
+  dialogueEntries: []
+--- !u!114 &-9091449375013427794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1270340182737134531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb8f1c6ca7f80984687d74b6934f71f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogueShow
+  dialogue: {fileID: 3602458047997931595}
+  dialogueLength: 5

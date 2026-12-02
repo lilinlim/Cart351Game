@@ -29,6 +29,15 @@ public class PlayerInteraction : MonoBehaviour
         if (npcNear == null)
             return;
 
+        // if(npcNear != null){
+        //     dialogueNear = npcNear.GetComponent<NPCDialogueShow>();
+        //     NPCNeeds npcNeeds = npcNear.GetComponent<NPCNeeds>();
+
+        //     if(npcNeeds != null && dialogueNear != null){
+                
+        //     }
+        // }
+
         if(npcNear != null && Keyboard.current.eKey.wasPressedThisFrame) {
             dialogueNear = npcNear.GetComponent<NPCDialogueShow>();
 
@@ -94,12 +103,14 @@ public class PlayerInteraction : MonoBehaviour
 
         //randomly decides if npc accepts the suggestion
         if(Random.Range(0f, 100f) <= acceptChance){
+            npcNear.GetComponent<NPCDialogueShow>()?.Speaking(NPCDialogueList.SuggestA);
             message = npcNear.name + "suggestion accepted";
             Debug.Log(npcNear.name + activity + "SUGGESTION ACCEPTED");
 
             //npc going to the accepted activity
             activityDestination.GoToDestination(activity);
         } else {
+            npcNear.GetComponent<NPCDialogueShow>()?.Speaking(NPCDialogueList.SuggestD);
             message = npcNear.name + "suggestion declined";
             //suggestion declined
             Debug.Log(npcNear.name + activity + "SUGGESTION DECLINED");
