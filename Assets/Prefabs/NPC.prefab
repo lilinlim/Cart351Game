@@ -17,6 +17,8 @@ GameObject:
   - component: {fileID: -9092732126012646707}
   - component: {fileID: -5018181860379937972}
   - component: {fileID: 3677035644320973378}
+  - component: {fileID: 1676103212979714400}
+  - component: {fileID: 3602458047997931595}
   m_Layer: 0
   m_Name: NPC
   m_TagString: NPC
@@ -248,11 +250,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 676d0d56b0ef1ca439632501f982617d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCActivityDestination
-  wanderer: {fileID: 0}
-  needs: {fileID: 0}
+  wanderer: {fileID: 3540129553679836321}
+  needs: {fileID: -9092732126012646707}
   foodArea: {fileID: 0}
   sleepArea: {fileID: 0}
   funArea: {fileID: 0}
   socialArea: {fileID: 0}
   activityLength: 3
   restoration: 20
+--- !u!114 &1676103212979714400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1270340182737134531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52143b2d458d5d9458fee7897dcc8ca5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCVisuals
+  activityDestination: {fileID: 3677035644320973378}
+  npcName: NPC
+--- !u!114 &3602458047997931595
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1270340182737134531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9693253057c2efd4d9d2727a90ea25dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  dialogue: {fileID: 0}

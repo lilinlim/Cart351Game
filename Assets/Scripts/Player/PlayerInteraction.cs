@@ -5,12 +5,18 @@ public class PlayerInteraction : MonoBehaviour
 {
     public float interactionClose = 2f;
 
+    //npc interaction
     private GameObject[] npcs;
     private GameObject npcNear;
 
+    //calling other references
     private NPCActivityDestination activityDestination;
     private NPCNeeds needs;
     private NPCController personalityController;
+    private NPCDialogueShow dialogueNear;
+
+    //for visual indication - empty string to easily change message
+    private string message = "";
 
     private void Start(){
         //finds all npcs with the NPC tag
@@ -22,6 +28,14 @@ public class PlayerInteraction : MonoBehaviour
 
         if (npcNear == null)
             return;
+
+        if(npcNear != null && Keyboard.current.eKey.wasPressedThisFrame) {
+            dialogueNear = npcNear.GetComponent<NPCDialogueShow>();
+
+            if(dialogueNear != null){
+                dialogueNear.Speaking(NPCDialogueList.Greeting);
+            }
+        }
         
         if(activityDestination.isBusy)
             return;
@@ -54,6 +68,7 @@ public class PlayerInteraction : MonoBehaviour
             if(npc == null)
                 continue;
             
+            //
             float distance = Vector2.Distance(transform.position, npc.transform.position);
 
             if(distance <= closestDist){
@@ -79,11 +94,13 @@ public class PlayerInteraction : MonoBehaviour
 
         //randomly decides if npc accepts the suggestion
         if(Random.Range(0f, 100f) <= acceptChance){
+            message = npcNear.name + "suggestion accepted";
             Debug.Log(npcNear.name + activity + "SUGGESTION ACCEPTED");
 
             //npc going to the accepted activity
             activityDestination.GoToDestination(activity);
         } else {
+            message = npcNear.name + "suggestion declined";
             //suggestion declined
             Debug.Log(npcNear.name + activity + "SUGGESTION DECLINED");
         }
@@ -129,15 +146,8 @@ public class PlayerInteraction : MonoBehaviour
         return Mathf.Clamp(chance, 10f, 95f);
     }
 
-    private void OnGUI()
-    {
-        if (npcNear == null)
-            return;
-
-        GUI.Label(
-            new Rect(10, 10, 400, 25),
-            "Suggest: 1 Eat | 2 Sleep | 3 Fun | 4 Socialize"
-        );
+    private void OnGUI(){
+        GUI.Label(new Rect(10, 40, 400, 25), message);
     }
 
     private void OnDrawGizmosSelected()

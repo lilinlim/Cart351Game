@@ -7,22 +7,30 @@ public class NPCNeeds : MonoBehaviour
     [Header("NEEDS")]
     [Range(0, 100)]
     public float hunger = 100f; //REMINDER f for float values
-
     [Range(0, 100)]
     public float energy = 100f;
-
     [Range(0, 100)]
     public float fun = 100f; //change entertainment to fun
-
     [Range(0, 100)]
     public float social = 100f;
 
-    //value of reduction.. random values to change after testing
-    [Header("REDUCTION")]
-    public float hungerRed = 10f; //Random.Range(2f, 10f);
-    public float energyRed = 10f;
-    public float funRed = 10f;
-    public float socialRed = 10f;
+    public Vector2 hungerRange = new Vector2(0.5f, 10f);
+    public Vector2 energyRange = new Vector2(0.5f, 10f);
+    public Vector2 funRange = new Vector2(0.5f, 10f);
+    public Vector2 socialRange = new Vector2(0.5f, 10f);
+
+    //value of reduction
+    private float hungerRed;
+    private float energyRed;
+    private float funRed;
+    private float socialRed;
+
+    private void Start(){
+        hungerRed = Random.Range(hungerRange.x, hungerRange.y);
+        energyRed = Random.Range(energyRange.x, energyRange.y);
+        funRed = Random.Range(funRange.x, funRange.y);
+        socialRed = Random.Range(socialRange.x, socialRange.y);
+    }
 
     //updating need values
     public void Update(){
@@ -68,14 +76,4 @@ public class NPCNeeds : MonoBehaviour
         social += amount;
         ClampingNeeds();
     }
-
-// private void OnGUI()
-// {
-//     if (GUI.Button(new Rect(10, 10, 150, 30), "Test Eat"))
-//     {
-//         Debug.Log("TEST eat");
-//         RestoreHunger(25f);
-//         Debug.Log("hunger: " + hunger);
-//     }
-// }
 }

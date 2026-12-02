@@ -34,14 +34,17 @@ public class NPCActivityDestination : MonoBehaviour
         }
     }
 
-
     public void GoToDestination(NPCActivity activity){
         if(isBusy)
             return;
 
         currentActivity = activity;
 
+        //update npc ui for activity
+        GetComponent<NPCVisuals>()?.SetActivityText(activity.ToString());
+
         if(activity == NPCActivity.Walk){
+            GetComponent<NPCVisuals>()?.SetActivityText("walking");
             wanderer.ResumeWandering();
             return;
         }
@@ -109,11 +112,8 @@ public class NPCActivityDestination : MonoBehaviour
         isBusy = false;
 
         //continue default activity = wandering
+        GetComponent<NPCVisuals>()?.SetActivityText("walking");
         wanderer.ResumeWandering();
     }
-
-        
-
-        
     
 }
