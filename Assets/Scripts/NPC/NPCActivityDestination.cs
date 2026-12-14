@@ -102,7 +102,9 @@ public class NPCActivityDestination : MonoBehaviour
                 break;
 
             case NPCActivity.Socialize:
-                needs.RestoreSocial(restoration);
+                //commenting it out so it can see other NPCs for social need
+                //needs.RestoreSocial(restoration);
+                AttemptSocialize();
                 break;
         }
 
@@ -114,6 +116,33 @@ public class NPCActivityDestination : MonoBehaviour
         //continue default activity = wandering
         GetComponent<NPCVisuals>()?.SetActivityText("walking");
         wanderer.ResumeWandering();
+    }
+
+    //NPCs try to find each other to fill out socializing need
+    private void AttemptSocialize(){
+    NPCActivityDestination[] npcs = FindObjectsByType<NPCActivityDestination>(FindObjectsSortMode.None);
+
+    foreach (NPCActivityDestination other in npcs){
+        //making sure it doesn't "interact" with itself
+        if(other == this)
+            continue;
+
+        //
+        float distance = Vector2.Distance(transform.position, other.transform.position);
+
+        if(distance <= 1.5f){
+            Debug.Log(gameObject.name + "socializing with" + other.gameObject.name);
+
+            //restoration of both needs
+            needs.RestoreSocial(restoration);
+            other.needs.RestoreSocial(restoration);
+        }
+    }
+
+    Debug.Log("no one to socialize with" + gameObject.name);
+
+    //if finds no one nearby, still has to restore it
+    needs.RestoreSocial(restoration);
     }
     
 }
